@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/37081446/README.1.md)
+(https://github.com/user-attachments/files/37081446/README.1.md)
 # Proyek Akhir Sistem Paralel — Topik A
 Akselerasi Pemrosesan Sinyal RF (FFT & Korelasi / Matched Filter): CPU Multi-Core vs. GPU
 
